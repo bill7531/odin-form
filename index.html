@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title>Odin Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="left">
+        <div class="logobar">
+            <div class="logo">
+                
+            </div>
+            <div class="title">
+                FORM
+            </div>
+        </div>
+        <div class="credit">
+
+        </div>
+    </div>
+        
+    <div class="right">
+        <h1 class="heading1">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. <br> Sign up now to get started.</h1>
+
+        <h1 class="heading2"><br>You <em>know</em> you want to.</h1>
+        
+        
+        <form id="sign-up" action="/submit" method="POST">
+        <h2 class="form-title"> Sign up now!</h2>    
+            <div class="input-field">
+                <label for="firstname">FIRST NAME</label>
+                <input type="text" placeholder="First Name" name="firstname" id="firstname" required>
+            </div>
+            <div class="input-field">
+                <label for="lastname">LAST NAME</label>
+                <input type="text" placeholder="Last Name" name="lastname" id="lastname" required>
+            </div>
+            <div class="input-field">
+                <label for="email">EMAIL</label>
+                <input type="email" placeholder="Email" name="email" id="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" required>
+            </div>
+            <div class="input-field">
+                <label for="phone">PHONE NUMBER</label>
+                <input type="text" placeholder="XXX-XXX-XXXX" name="phone" id="phone" inputmode = "tel" pattern="[\(\)\d\s\-]+" required>
+            </div>
+            <div class="input-field">
+                <label for="password">PASSWORD</label>
+                <input type="password" placeholder="Password" name="password" id="password" required>
+            </div>
+            <div class="input-field">
+                <label for="confirm-password" id="confirm-label" error="">CONFIRM PASSWORD</label>
+                <input type="password" placeholder="Confirm password" name="confirm-password" id="confirm-password" required>
+            </div>
+        </form>
+        <button type="submit" form="sign-up">Create Account</button>
+    </div>
+</body>
+</html>
